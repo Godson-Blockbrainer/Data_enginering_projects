@@ -15,7 +15,7 @@
 | The moment | 7 a.m., packing the lunchbox, and the box of plastic sandwich bags is empty |
 | On screen | The bag in his hand, with a sandwich inside. He presses the seal shut |
 | Length | 10 seconds, about 30 words |
-| Research | Skipped. No research tool in this session. Before real use, save 5–10 ads for reusable food bags and keep one as a performance reference |
+| Research | One online example found. See section 8 |
 
 ---
 
@@ -108,3 +108,45 @@ Also check by hand:
 - **Frame rate:** is it 30 or 60 fps?
 
 Label the ad as AI wherever the platform requires it.
+
+---
+
+## 8. Research: one real example from online
+
+**Source:** [Motion ad library, Stasher](https://motionapp.com/library/stasher), an ad breakdown of a real reusable-bag ad by the brand Stasher. I read a search summary of this page, not the video itself. Watch the ad yourself before relying on these notes.
+
+What the summary says about its structure:
+- **First line / tone:** the creator sounds fed up about plastic waste.
+- **On screen in the first second:** the creator holds **two plastic bags** in hand.
+- **How the product shows up:** the same reusable bags are shown in several uses: meal prep, school lunches, the freezer, leftovers.
+- **Style:** a mix of UGC and polished commercial shots.
+
+**What we take:** the opening idea of starting on the *problem object* in hand (the plastic bags) before the product appears.
+**What we don't take:** Stasher's words, brand name, product, or claims (such as their seal, warranty or "replaces X bags" numbers). Our sample product makes no claims.
+
+**Product photo:** I found no free stock photo of a silicone bag. If you want a free photo for practice, search pexels.com or unsplash.com for "silicone food bag" and check each photo's license. Don't use photos from brand or shop pages: they are copyrighted.
+
+---
+
+## 9. Variant from the research: open on the problem object
+
+Changes **one thing only**: the opening action. Same character, same product sheet, same script A.
+
+Attach: **@Image 1** = `char_dad_master.jpg`, **@Image 2** = product sheet.
+
+```
+@Image 1 is the exact man, his t-shirt, the kitchen and the light. @Image 2 shows the exact product from four angles: {bag description}.
+
+Realistic phone video, vertical 9:16, the phone is propped against the toaster. One continuous static shot, no cuts, no zoom. Open on the same framing as @Image 1, but he is already holding an empty cardboard box of plastic sandwich bags upside down. The reusable bag, with a sandwich inside, lies open on the counter.
+
+On "Okay" he shakes the empty box once, then drops it out of frame on "every single morning". On "these" he picks the reusable bag up with both hands and holds it at chest height, facing the camera. On "seal it" he presses the seal shut with his thumbs. On "Done" he drops it into the lunchbox. The bag stays one single bag, same size, same colour, never changes.
+
+He says exactly this, nothing added:
+"Okay, so every morning I used to run out of sandwich bags. Like, every single morning. Now I just use these. Fill it, seal it, wash it tonight. Done."
+
+At the end he holds still for half a second.
+
+Phone-camera look, flat everyday colours, sharp background. His natural voice, phone mic, quiet kitchen room tone. No music, no on-screen text, no subtitles, no readable text on the box, no logos.
+```
+
+Draft both the base (section 5) and this variant at 480p, then compare. Since only the opening changed, any difference in results comes from the opening.
