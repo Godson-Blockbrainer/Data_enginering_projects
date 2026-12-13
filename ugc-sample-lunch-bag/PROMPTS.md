@@ -124,6 +124,8 @@ What the summary says about its structure:
 **What we take:** the opening idea of starting on the *problem object* in hand (the plastic bags) before the product appears.
 **What we don't take:** Stasher's words, brand name, product, or claims (such as their seal, warranty or "replaces X bags" numbers). Our sample product makes no claims.
 
+**Placeholder image:** `product_placeholder.png` in this folder is a simple drawing made in code (a green bag with a sandwich inside), free to use for practice. Replace it with a real photo for a real ad.
+
 **Product photo:** I found no free stock photo of a silicone bag. If you want a free photo for practice, search pexels.com or unsplash.com for "silicone food bag" and check each photo's license. Don't use photos from brand or shop pages: they are copyrighted.
 
 ---
